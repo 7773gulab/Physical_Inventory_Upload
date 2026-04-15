@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Physical Inventory Upload Program",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Physical Inventory Upload Program"
+  },
+  "ui5AppDetails": {
+    "appId": "zphysicalinventoryuploader"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_33AEC8063FEAB331448B02B8456DCDC34F7DA0FB_TM",
+    "semanticObject": "zphysical_inventory_up",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_33AEC8063FEAB331448B02B8456DCDC34F7DA0FB_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Physical Inventory Upload Program",
+        "subtitle": "MM"
+      }
+    }
+  ]
+}
